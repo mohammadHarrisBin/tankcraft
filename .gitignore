@@ -1,0 +1,10 @@
+node_modules
+dist
+*.local
+.DS_Store
+.vite
+coverage
+
+# Local QA captures and sample photos. The README gallery lives in docs/screenshots.
+/screenshots/
+/photo-tests/
